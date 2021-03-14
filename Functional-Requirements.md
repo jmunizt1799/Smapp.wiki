@@ -22,10 +22,10 @@
 | 18 | A User should be able to delete messages| Med | From #16|
 | 19 | A User should be able to ignored messages| Med | From #16 |
 | 20 | The User should be able to update information  | High  | None |
-| 22 | The User should be able to delete posts | High  | From #20|
-| 23 | The User should be able to delete comments | High | From #20|
-| 24 | The User should be able to upload posts  | Med | From #20 |
-| 25 | A user should be able to get notifications if some tagged them in a post| Low | From #13 |
-| 26 | A user should be able to get notifications if someone commented their username| Low | From #13 |
+| 21 | The User should be able to delete posts | High  | From #20|
+| 22 | The User should be able to delete comments | High | From #20|
+| 23 | The User should be able to upload posts  | Med | From #20 |
+| 24 | A user should be able to get notifications if some tagged them in a post| Low | From #13 |
+| 25 | A user should be able to get notifications if someone commented their username| Low | From #13 |
 
 
